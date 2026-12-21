@@ -11,10 +11,10 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@specimen/core": "*",
     "commander": "^14.0.3",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "zod": "^4.6.7"
   }
 }
