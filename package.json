@@ -26,7 +26,7 @@
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6",
     "fast-check": "^4.11.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.0",
     "vitest": "^5.1.1"
   }
